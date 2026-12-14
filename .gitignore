@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.png
+*.jpg
+*.tif
+*.pdf
+.env
+.env.*
+config.local.*
+.lan-print-scan-*
